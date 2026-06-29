@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 160" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main logo container -->
+  <defs>
+    <style>
+      .kif-text { font-family: 'Arial', 'Helvetica', sans-serif; fill: white; font-weight: bold; letter-spacing: 2px; }
+      .kif-title { font-size: 24px; font-weight: 700; }
+      .kif-subtitle { font-size: 10px; font-weight: 400; letter-spacing: 1px; opacity: 0.7; }
+    </style>
+  </defs>
+
+  <!-- Main text -->
+  <text x="20" y="40" class="kif-text kif-title">Kazakhstan</text>
+  <text x="20" y="70" class="kif-text kif-title">Insurance</text>
+  <text x="20" y="100" class="kif-text kif-title">Forum</text>
+
+  <!-- Tagline -->
+  <text x="260" y="80" class="kif-text kif-subtitle">Опыт</text>
+  <text x="260" y="95" class="kif-text kif-subtitle">Идеи</text>
+  <text x="260" y="110" class="kif-text kif-subtitle">Возможности</text>
+
+  <!-- Geometric pyramid logo -->
+  <g transform="translate(320, 35)">
+    <!-- Outer triangle -->
+    <polygon points="35,0 70,60 0,60" fill="none" stroke="white" stroke-width="1.2"/>
+
+    <!-- Inner geometric pattern -->
+    <line x1="35" y1="0" x2="35" y2="60" stroke="white" stroke-width="1"/>
+    <line x1="17.5" y1="30" x2="52.5" y2="30" stroke="white" stroke-width="1"/>
+
+    <!-- More grid lines -->
+    <line x1="52.5" y1="30" x2="35" y2="60" stroke="white" stroke-width="1"/>
+    <line x1="17.5" y1="30" x2="0" y2="60" stroke="white" stroke-width="1"/>
+    <line x1="8.75" y1="45" x2="61.25" y2="45" stroke="white" stroke-width="0.8" opacity="0.6"/>
+    <line x1="26.25" y1="45" x2="35" y2="60" stroke="white" stroke-width="0.8" opacity="0.6"/>
+    <line x1="43.75" y1="45" x2="35" y2="60" stroke="white" stroke-width="0.8" opacity="0.6"/>
+  </g>
+
+  <!-- "FUTURE" text below pyramid -->
+  <text x="330" y="125" class="kif-text kif-subtitle">FUTURE</text>
+</svg>

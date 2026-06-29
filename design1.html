@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title>Kazakhstan Insurance Forum 2026 | KIF 2026 — Almaty, 17 September</title>
+  <meta name="description" content="The premier annual gathering for Kazakhstan's insurance industry. Join industry leaders, regulators, and experts at KIF 2026 in Almaty on 17 September to shape the future of insurance." />
+  <meta name="keywords" content="Kazakhstan Insurance Forum, KIF 2026, IPGF, insurance conference Kazakhstan, insurance industry Almaty, insurtech Central Asia" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kazakhstan Insurance Forum 2026 | KIF 2026" />
+  <meta property="og:description" content="500+ industry leaders. 2 days. One agenda: the future of Kazakhstani insurance. Register for KIF 2026 in Almaty." />
+  <meta property="og:image" content="https://placehold.co/1200x630/0A1628/C9A84C?text=KIF+2026" />
+  <meta property="og:url" content="https://kif2026.kz" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── TOKENS ── */
+    :root {
+      --navy:      #002699;
+      --navy-mid:  #0033BB;
+      --teal:      #4DD9FF;
+      --teal-dim:  #2593AB;
+      --gold:      #D4A645;
+      --gold-dim:  #A0832D;
+      --slate:     #DBEBF5;
+      --muted:     #5A7A96;
+      --white:     #FFFFFF;
+      --text-dark: #232237;
+
+      --ff-display: 'Onest',Arial,sans-serif;
+      --ff-body:    'FreeSet', system-ui, sans-serif;
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+
+      --shadow-card: 0 4px 24px rgba(0,38,153,.12);
+      --shadow-lift: 0 8px 40px rgba(0,38,153,.2);
+    }
+
+    /* ── RESET ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--ff-body); color: var(--text-dark); background: var(--white); -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    /* ── UTILITY ── */
+    .container { width: 100%; max-width: 1360px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 96px 0; }
+    .section--dark { background: var(--navy); color: var(--white); }
+    .section--slate { background: var(--slate); }
+    .eyebrow { font-family: var(--ff-body); font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .section-title { font-family: var(--ff-display); font-size: clamp(28px, 4vw, 42px); font-weight: 700; line-height: 1.18; color: var(--navy); }
+    .section-title--light { color: var(--white); }
+    .section-intro { font-size: 17px; line-height: 1.75; color: var(--muted); max-width: 600px; margin-top: 14px; }
+    .section-intro--light { color: #A8BDD0; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 30px; border-radius: var(--radius-sm); font-family: var(--ff-body); font-size: 14px; font-weight: 600; letter-spacing: .04em; cursor: pointer; border: none; transition: transform .15s, box-shadow .15s, background .15s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn--gold { background: var(--gold); color: var(--navy); }
+    .btn--gold:hover { background: #DFB54E; box-shadow: 0 6px 24px rgba(212,166,69,.4); }
+    .btn--outline { background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,.35); }
+    .btn--outline:hover { border-color: var(--teal); color: var(--teal); }
+    .tag { display: inline-block; padding: 4px 12px; border-radius: 99px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+    .tag--teal { background: rgba(77,217,255,.15); color: var(--teal); }
+    .tag--gold { background: rgba(212,166,69,.15); color: var(--gold); }
+
+    /* ── NAV ── */
+    .nav { position: fixed; background: #002699; top: 0; left: 0; right: 0; z-index: 100; padding: 24px 0; transition: background .3s, backdrop-filter .3s, box-shadow .3s; }
+    .nav .container { max-width: 1360px; }
+    .nav.scrolled { background: #002699
+        ; backdrop-filter: blur(16px); box-shadow: 0 1px 0 rgba(255,255,255,.08); }
+    .nav__inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .nav__logo { display: flex; align-items: center; gap: 10px; }
+    .nav__logo-mark { width: 80px; height: 70px; display: inline-flex; align-items: center; }
+    .nav__logo-mark span { font-family: var(--ff-display); font-size: 14.5px; font-weight: 700; color: var(--navy); line-height: 1; }
+    .nav__name { font-family: var(--ff-body); font-size: 13px; font-weight: 600; color: var(--white); letter-spacing: .04em; line-height: 1.3; }
+    .nav__name small { display: block; font-weight: 400; opacity: .5; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+    .nav__links { display: flex; align-items: center; gap: 32px; }
+    .nav__links a { font-size: 14.5px; font-weight: 500; color: var(--slate); transition: color .15s; }
+    .nav__links a:hover { color: var(--white); }
+    .nav__cta { margin-left: 8px; padding: 10px 22px; font-size: 13px; }
+    @media (max-width: 768px) { .nav__links { display: none; } }
+
+    /* ── HERO ── */
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; overflow: hidden; background: var(--white); }
+    .hero__canvas { position: absolute; inset: 0; opacity: .35; }
+    .hero__gradient { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 70% at 0% 0%, #1f3695 0%, transparent 65%), radial-gradient(ellipse 50% 60% at 115% 40%, #1f3695 0%, transparent 60%); }
+    .hero__inner { position: relative; z-index: 2; padding: 140px 0 100px; display: grid; grid-template-columns: 1fr 520px; gap: 60px; align-items: start; }
+    .hero__gallery { position: relative; width: 100%; height: 100%; min-height: 400px; border-radius: var(--radius-lg); overflow: hidden; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); }
+    .gallery-track { display: flex; width: 100%; height: 100%; transition: transform .3s ease-in-out; }
+    .gallery-track img { width: 100%; height: 100%; object-fit: cover; object-position: center; flex-shrink: 0; }
+    .hero__gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .hero__gallery-item { border-radius: 24px; overflow: hidden; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); }
+    .hero__gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s ease; }
+    .hero__gallery-item:hover img { transform: scale(1.03); }
+    .hero__aside { display: flex; flex-direction: column; gap: 32px; align-items: flex-end; }
+    .hero__content { width: 100%; max-width: 520px; }
+    .hero__badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(212,166,69,.1); border: 1px solid rgba(212,166,69,.3); border-radius: 99px; padding: 6px 14px 6px 8px; margin-bottom: 28px; }
+    .hero__badge-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); animation: pulse 2s infinite; }
+    .hero__badge span { font-size: 12px; font-weight: 600; color: var(--gold); letter-spacing: .08em; text-transform: uppercase; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .4; } }
+    .hero__title { font-family: var(--ff-display); font-size: clamp(38px, 5.5vw, 68px); font-weight: 700; line-height: 1.1; color: var(--text-dark); }
+    .hero__title em { font-style: normal; color: var(--gold); }
+    .hero__subtitle { font-size: clamp(15px, 1.8vw, 18px); line-height: 1.75; color: #848484; margin-top: 22px; max-width: 520px; }
+    .hero__meta { display: flex; align-items: center; gap: 24px; margin-top: 28px; flex-wrap: wrap; }
+    .hero__meta-item { display: flex; align-items: center; gap: 8px; font-size: 14.5px; color: var(--text-dark); }
+    .hero__meta-item svg { color: var(--navy); flex-shrink: 0; }
+    .hero__actions { display: flex; align-items: center; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
+    .hero__card { width: 100%; max-width: 520px; background: transparent; border: transparent; border-radius: var(--radius-lg);  backdrop-filter: blur(12px); }
+    .hero__card-label { font-size: 11px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: var(--text-dark); margin-bottom: 20px; }
+    .countdown { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .countdown__unit { padding: 16px; background: rgba(212,166,69,.1); border: 1px solid rgba(212,166,69,.3); border-radius: var(--radius-md); text-align: center; }
+    .countdown__num { font-family: var(--ff-display); font-size: 28px; font-weight: 700; color: var(--text-dark); line-height: 1; }
+    .countdown__lbl { font-size: 11px; color: var(--text-dark); margin-top: 6px; text-transform: uppercase; letter-spacing: .12em; }
+    .hero__stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+    .hero__stat { background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); border-radius: var(--radius-md); padding: 16px; }
+    .hero__stat-num { font-family: var(--ff-display); font-size: 28px; font-weight: 700; color: var(--gold); line-height: 1; }
+    .hero__stat-lbl { font-size: 11px; color: rgba(255,255,255,.45); margin-top: 4px; line-height: 1.4; }
+    @media (max-width: 900px) { .hero__inner { grid-template-columns: 1fr; } .hero__aside { align-items: stretch; } }
+    @media screen and (max-width: 320px) { .hero__gallery { height: 240px } }
+
+    /* ── ABOUT ── */
+    .about__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .about__visual { position: relative; }
+    .about__img-wrap { position: relative; z-index: 1; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4/3; background: var(--slate); box-shadow: 0px 0px 32px 10px rgba(0,38,153,.5);  }
+    .about__img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .about__badge { position: absolute; bottom: -16px; right: -16px; width: 80px; height: 80px; background: var(--navy); border-radius: var(--radius-md); padding: 18px 22px; box-shadow: var(--shadow-lift); }
+    .about__pillars { display: flex; flex-direction: column; gap: 20px; margin-top: 36px; }
+    .about__pillar { display: flex; gap: 16px; align-items: flex-start; }
+    .about__pillar-icon { width: 40px; height: 40px; border-radius: var(--radius-sm); background: rgba(39, 42, 42, 0.12); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .about__pillar-icon svg { color: var(--navy); }
+    .about__pillar-title { font-size: 15px; font-weight: 600; color: var(--text-dark); }
+    .about__pillar-body { font-size: 13px; color: var(--muted); line-height: 1.6; margin-top: 3px; }
+    .support-banner { max-width: 860px; margin: 32px 0px; padding: 28px 32px; border-radius: var(--radius-lg); background: var(--navy); color: var(--white); text-align: center; box-shadow: var(--shadow-card); }
+    .support-banner__eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--slate); margin-bottom: 12px; }
+    .support-banner__title { font-family: var(--ff-display); font-size: clamp(20px, 2.6vw, 28px); font-weight: 700; line-height: 1.2; }
+    .support-banner__img { width: 80px; height: 80px; object-fit: contain; margin: 0 auto 12px; }
+    @media (max-width: 768px) { .about__grid { grid-template-columns: 1fr; gap: 40px; } .about__badge { right: 0; } }
+
+    /* ── THEMES ── */
+    .themes__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 52px; }
+    .theme-card { background: var(--white); border: 1px solid rgba(0,38,153,.08); border-radius: var(--radius-lg); padding: 32px; transition: box-shadow .2s, transform .2s; }
+    .theme-card:hover { box-shadow: var(--shadow-lift); transform: translateY(-4px); }
+    .theme-card__icon { width: 52px; height: 52px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+    .theme-card__icon--navy { background: rgba(0,38,153,.07); }
+    .theme-card__icon--teal { background: rgba(77,217,255,.12); }
+    .theme-card__icon--gold { background: rgba(212,166,69,.1); }
+    .theme-card__icon svg { width: 26px; height: 26px; }
+    .theme-card__title { font-family: var(--ff-display); font-size: 18px; font-weight: 600; color: var(--text-dark); line-height: 1.3; }
+    .theme-card__body { font-size: 13px; color: var(--muted); line-height: 1.7; margin-top: 10px; }
+    .theme-card__topics { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+    .theme-card__topic { padding: 3px 10px; border-radius: 99px; background: var(--slate); font-size: 11px; font-weight: 500; color: var(--muted); }
+    @media (max-width: 900px) { .themes__grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .themes__grid { grid-template-columns: 1fr; } }
+
+    /* ── AGENDA ── */
+    .agenda__tabs { display: flex; gap: 4px; background: rgba(255,255,255,.06); border-radius: var(--radius-md); padding: 4px; width: fit-content; margin-bottom: 36px; }
+    .agenda__tab { padding: 10px 24px; border-radius: 8px; font-size: 16px; font-weight: 600; color: rgba(255,255,255,.5); cursor: pointer; border: none; background: transparent; transition: background .15s, color .15s; }
+    .agenda__tab.active { background: var(--white); color: var(--navy); }
+    .agenda__day { display: none; }
+    .agenda__day.active { display: block; }
+    .agenda__timeline { display: flex; flex-direction: column; gap: 12px; }
+    .agenda__item { display: grid; grid-template-columns: 90px 1fr; gap: 20px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); border-radius: var(--radius-md); padding: 20px 24px; transition: background .15s; }
+    .agenda__item:hover { background: rgba(255,255,255,.07); }
+    .agenda__item--highlight { border-color: rgba(212,166,69,.3); background: rgba(212,166,69,.06); }
+    .agenda__time { font-size: 13px; font-weight: 600; color: var(--teal); padding-top: 2px; }
+    .agenda__session-tag { margin-bottom: 6px; }
+    .agenda__session-title { font-size: 15px; font-weight: 600; color: var(--white); line-height: 1.4; }
+    .agenda__session-speaker { font-size: 12px; color: rgba(255,255,255,.45); margin-top: 6px; }
+
+    /* ── EXPANDED AGENDA CARDS ── */
+    .agenda-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 12px; transition: all .2s; }
+    .agenda-card:hover { background: rgba(255,255,255,.08); }
+    .agenda-card__header { display: grid; grid-template-columns: 100px 1fr 80px; gap: 20px; align-items: center; padding: 20px 24px; cursor: pointer; user-select: none; }
+    .agenda-card__time { font-size: 14px; font-weight: 700; color: var(--teal); }
+    .agenda-card__title { font-size: 15px; font-weight: 600; color: var(--white); line-height: 1.4; }
+    .agenda-card__toggle { width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.1); border-radius: 6px; cursor: pointer; transition: transform .3s, background .2s; }
+    .agenda-card__toggle:hover { background: rgba(77,217,255,.2); }
+    .agenda-card__toggle.open { transform: rotate(180deg); }
+    .agenda-card__toggle svg { width: 14px; height: 14px; stroke: var(--teal); }
+
+    .agenda-card__content { display: none; padding: 0 24px 24px 124px; animation: slideDown .3s ease-out; }
+    .agenda-card__content.open { display: block; }
+    @keyframes slideDown { from { opacity: 0; max-height: 0; } to { opacity: 1; max-height: 1000px; } }
+
+    .agenda-card__description { font-size: 13px; color: rgba(255,255,255,.6); line-height: 1.6; margin-bottom: 20px; }
+
+    .agenda-card__section-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--gold); margin-bottom: 14px; margin-top: 20px; }
+    .agenda-card__section-title:first-child { margin-top: 0; }
+
+    .speaker-placeholders { display: grid; grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); gap: 12px; }
+    .speaker-placeholder { aspect-ratio: 1; background: rgba(77,217,255,.15); border: 1.5px dashed rgba(77,217,255,.3); border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+    .speaker-placeholder__text { font-size: 11px; text-align: center; color: rgba(77,217,255,.5); padding: 8px; line-height: 1.3; }
+
+    /* ── SPEAKERS ── */
+    .speakers__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 52px; }
+    .speaker-card { background: var(--white); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid rgba(0,38,153,.08); transition: box-shadow .2s, transform .2s; }
+    .speaker-card:hover { box-shadow: var(--shadow-lift); transform: translateY(-4px); }
+    .speaker-card__photo { aspect-ratio: 1; overflow: hidden; background: var(--slate); position: relative; }
+    .speaker-card__photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(20%); transition: filter .3s; }
+    .speaker-card:hover .speaker-card__photo img { filter: grayscale(0%); }
+    .speaker-card__track { position: absolute; top: 12px; left: 12px; }
+    .speaker-card__body { padding: 18px 20px 20px; }
+    .speaker-card__name { font-family: var(--ff-display); font-size: 16px; font-weight: 600; color: var(--text-dark); }
+    .speaker-card__title { font-size: 12px; color: var(--muted); line-height: 1.5; margin-top: 4px; }
+    .speaker-card__company { display: flex; align-items: center; gap: 8px; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(0,38,153,.07); }
+    .speaker-card__company-logo { width: 28px; height: 28px; border-radius: 6px; background: var(--slate); object-fit: contain; padding: 3px; }
+    .speaker-card__company-name { font-size: 11px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+    @media (max-width: 900px) { .speakers__grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .speakers__grid { grid-template-columns: 1fr 1fr; } }
+
+    /* ── SPONSORS ── */
+    .sponsors__row { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 40px; margin-top: 44px; opacity: .55; filter: grayscale(1); }
+    .sponsors__logo { height: 36px; object-fit: contain; }
+
+    /* ── VENUE ── */
+    .venue__grid { display: grid; grid-template-columns: 1fr 400px; gap: 60px; align-items: start; }
+    .venue__map { border-radius: var(--radius-lg); overflow: hidden; height: 200px; background: var(--slate); border: 1px solid rgba(0,38,153,.1); }
+    .venue__map iframe { width: 100%; height: 100%; border: 0; }
+    .venue__details { display: flex; flex-direction: column; gap: 24px; }
+    .venue__detail-block { padding-bottom: 24px; border-bottom: 1px solid rgba(10,22,40,.07); }
+    .venue__detail-block:last-child { border-bottom: none; padding-bottom: 0; }
+    .venue__detail-label { font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--navy); margin-bottom: 8px; }
+    .venue__detail-title { font-size: 16px; font-weight: 600; color: var(--text-dark); }
+    .venue__detail-body { font-size: 13px; color: var(--muted); line-height: 1.7; margin-top: 4px; }
+    .venue__hotels { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+    .venue__hotel { display: flex; justify-content: space-between; align-items: center; background: var(--slate); border-radius: var(--radius-sm); padding: 10px 14px; }
+    .venue__hotel-name { font-size: 13px; font-weight: 600; color: var(--text-dark); }
+    .venue__hotel-dist { font-size: 12px; color: var(--muted); }
+    @media (max-width: 860px) { .venue__grid { grid-template-columns: 1fr; } .venue__map { height: 280px; } }
+
+    /* ── CTA BAND ── */
+    .cta-band { background: linear-gradient(135deg, #001A80 0%, #002699 50%, #003ACC 100%); padding: 80px 0; position: relative; overflow: hidden; }
+    .cta-band::before { content: ''; position: absolute; top: -40%; right: -10%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(77,217,255,.1) 0%, transparent 70%); border-radius: 50%; }
+    .cta-band__inner { position: relative; text-align: center; }
+    .cta-band__title { font-family: var(--ff-display); font-size: clamp(28px, 4vw, 46px); font-weight: 700; color: var(--white); line-height: 1.2; }
+    .cta-band__title em { font-style: normal; color: var(--gold); }
+    .cta-band__sub { font-size: 16px; color: #A8C8E8; margin-top: 14px; }
+    .cta-band__actions { display: flex; justify-content: center; gap: 16px; margin-top: 36px; flex-wrap: wrap; }
+
+    /* ── FOOTER ── */
+    .footer { background: #00104D; padding: 64px 0 32px; }
+    .footer__grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,.07); }
+    .footer__brand-name { font-family: var(--ff-display); font-size: 18px; font-weight: 700; color: var(--white); margin-top: 12px; }
+    .footer__brand-desc { font-size: 13px; color: rgba(255,255,255,.4); line-height: 1.7; margin-top: 10px; max-width: 260px; }
+    .footer__col-title { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: 18px; }
+    .footer__links { display: flex; flex-direction: column; gap: 12px; }
+    .footer__links a { font-size: 13px; color: rgba(255,255,255,.45); transition: color .15s; }
+    .footer__links a:hover { color: var(--white); }
+    .footer__bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 28px; flex-wrap: wrap; gap: 12px; }
+    .footer__copy { font-size: 12px; color: rgba(255,255,255,.25); }
+    .footer__social { display: flex; gap: 12px; }
+    .footer__social a { width: 34px; height: 34px; border-radius: 8px; background: rgba(255,255,255,.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.4); transition: background .15s, color .15s; }
+    .footer__social a:hover { background: rgba(77,217,255,.15); color: var(--teal); }
+    @media (max-width: 768px) { .footer__grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 480px) { .footer__grid { grid-template-columns: 1fr; } }
+
+    /* ── SECTION HEADER LAYOUT ── */
+    .section-header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px; }
+    .divider { width: 48px; height: 3px; background: linear-gradient(90deg, var(--navy), var(--gold)); border-radius: 2px; margin: 16px 0 0; }
+
+    /* ── SIGNAL GRID CANVAS ANIMATION ── */
+    #signal-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+    /* ── SCROLL ANIMATIONS ── */
+    .fade-up { opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) { .fade-up { transition: none; } }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+  <nav class="nav" id="main-nav">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="#" class="nav__logo">
+          <div class="nav__logo-mark"><img src="images/Рисунок2.png" alt="KIF 2026 Logo"></div>
+          <!---
+          <div class="nav__name">
+            Kazakhstan<br/>
+            Insurance<br/>
+            Forum
+            <small>Almaty · 17 September 2026</small>
+          </div>
+        -->
+        </a>
+        <div class="nav__links">
+          <a href="#about">О форуме</a>
+          <a href="#themes">Темы</a>
+          <a href="#agenda">Программа</a>
+          <a href="#speakers">Спикеры</a>
+          <a href="#partners">Партнеры</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+        <a href="https://ipgf.kz/registraciya-na-strahovoy-forum-2026/" class="btn btn--gold nav__cta">Регистрация участников</a>
+        <a href="#media" class="btn btn--gold nav__cta">Аккредитация СМИ</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="home">
+    <canvas id="signal-canvas" class="hero__canvas"></canvas>
+    <div class="hero__gradient"></div>
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__gallery">
+            <div class="gallery-track" id="galleryTrack">
+                <img src="images/IMG_3879.JPG" alt="Forum photo 1">
+                <img src="images/IMG_3923.JPG" alt="Forum photo 1">
+                <img src="images/IMG_3973.JPG" alt="Forum photo 1">
+                <img src="images/IMG_4100.JPG" alt="Forum photo 1">
+            </div>
+        </div>
+        <div class="hero__aside">
+          <div class="hero__content">
+            <div class="hero__badge">
+              <span class="hero__badge-dot"></span>
+              <span>Регистрация открыта · Участие бесплатное</span>
+            </div>
+            <h1 class="hero__title">
+              Kazakhstan<br/>
+              Insurance<br/>
+              <em>Forum 2026</em>
+            </h1>
+            <p class="hero__subtitle">
+              Главная экспертная площадка региона, объединяющая лидеров страхового сектора, регуляторов и международных экспертов для формирования технологичного и устойчивого будущего индустрии.
+            </p>
+            <div class="hero__meta">
+              <div class="hero__meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                InterContinental Almaty
+              </div>
+              <div class="hero__meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                17 сентября 2026
+              </div>
+            </div>
+            <!--
+            <div class="hero__actions">
+              <a href="#register" class="btn btn--gold">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                Register Now
+              </a>
+              <a href="#agenda" class="btn btn--outline">View Agenda</a>
+            </div>
+            -->
+          </div>
+          <div class="hero__card">
+            <div class="hero__card-label">До начала форума</div>
+            <div class="countdown" id="countdown">
+              <div class="countdown__unit"><span class="countdown__num" id="cd-days">--</span><span class="countdown__lbl">Дней</span></div>
+              <div class="countdown__unit"><span class="countdown__num" id="cd-hours">--</span><span class="countdown__lbl">Часов</span></div>
+              <div class="countdown__unit"><span class="countdown__num" id="cd-mins">--</span><span class="countdown__lbl">Минут</span></div>
+              <div class="countdown__unit"><span class="countdown__num" id="cd-secs">--</span><span class="countdown__lbl">Секунд</span></div>
+            </div>
+            <!--
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <div class="hero__stat-num">n+</div>
+                <div class="hero__stat-lbl">Expert Speakers</div>
+              </div>
+              <div class="hero__stat">
+                <div class="hero__stat-num">4</div>
+                <div class="hero__stat-lbl">Panel Sessions</div>
+              </div>
+              <div class="hero__stat">
+                <div class="hero__stat-num">2</div>
+                <div class="hero__stat-lbl">Int'l Expert Reports</div>
+              </div>
+              <div class="hero__stat">
+                <div class="hero__stat-num">1</div>
+                <div class="hero__stat-lbl">Focused Day</div>
+              </div>
+            </div>
+            -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about__grid fade-up">
+        <div class="about__content">
+          <p class="eyebrow">О форуме</p>
+          <h2 class="section-title">Новые горизонты.<br/>Перезагрузка рынка и борьба за доверие.</h2>
+          <div class="divider"></div>
+          <p class="section-intro">
+            Kazakhstan Insurance Forum 2026 — это ключевая площадка для обсуждения актуальных вопросов и тенденций страховой отрасли. Форум, организованный IPGF, объединит специалистов, управленцев, аналитиков и представителей смежных отраслей для обсуждения актуальных направлений роста страхового сектора.
+          </p>
+          <div class="support-banner fade-up">
+                <p class="support-banner__eyebrow">При поддержке</p>
+                <img class="support-banner__img" src="images/Emblem_of_Kazakhstan.png"  />
+                <h3 class="support-banner__title">Агентство Республики Казахстан
+по регулированию и развитию
+финансового рынка</h3>
+          </div>
+        </div>
+        <div class="about__visual">
+          <div class="about__img-wrap">
+            <img src="images/IMG_4159.JPG"/>
+          </div>
+          <div class="about__badge">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ THEMES ═══════════════════════════ -->
+  <section class="section section--slate" id="themes">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div>
+          <p class="eyebrow">Панельные сессии</p>
+          <h2 class="section-title">Основные темы форума</h2>
+          <div class="divider"></div>
+        </div>
+        <p style="max-width:380px;font-size:14px;color:var(--muted);line-height:1.7;">Четыре высокоэффективные дискуссии, каждая из которых посвящена определяющей задаче для страхового сектора Казахстана.</p>
+      </div>
+      <div class="themes__grid fade-up" style="grid-template-columns: repeat(2,1fr);">
+
+        <div class="theme-card">
+          <div class="theme-card__icon theme-card__icon--navy">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#002699" stroke-width="1.8"><path d="M3 19L9 13L13 17L21 8M21 8H16M21 8V13" rx="2"/></svg>
+          </div>
+          <div class="tag tag--teal" style="margin-bottom:12px;">Панель 1</div>
+          <h3 class="theme-card__title">Стратегия 2030: Векторы законодательного развития и трансформации</h3>
+          <p class="theme-card__body">Трансформация страхового сектора до 2030 года через призму новой редакции закона, которая призвана стать точкой роста и механизмом увеличения вклада отрасли в ВВП с текущих 1,5%. Эксперты обсудят инновационные бизнес-модели для повышения капитализации компаний, а также вопросы экономической целесообразности и баланса при расширении обязательных видов страхования.</p>
+        </div>
+
+        <div class="theme-card">
+          <div class="theme-card__icon theme-card__icon--teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#2593AB" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <div class="tag tag--teal" style="margin-bottom:12px;">Панель 2</div>
+          <h3 class="theme-card__title">Страховой пояс Шелкового пути: Интеграция тюркских рынков</h3>
+          <p class="theme-card__body">Изучение трансграничных возможностей в тюркоязычных государствах - страхование грузов и логистики в новых торговых коридорах, объединение рисков катастроф NatCat, защита инвестиций в инфраструктуру и гармонизация законодательства.</p>
+        </div>
+
+        <div class="theme-card">
+          <div class="theme-card__icon theme-card__icon--gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D4A645" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <div class="tag tag--gold" style="margin-bottom:12px;">Панель 3</div>
+          <h3 class="theme-card__title">Жизнь не по плану: Почему мы боимся страховать будущее?</h3>
+          <p class="theme-card__body">Эксперты обсудят, как изменить отношение к страхованию будущего, преодолеть поведенческие барьеры клиентов, раскрыть потенциал накопительных страховых продуктов и пенсионных аннуитетов, а также укрепить доверие к рынку через высокие стандарты сервиса и этичные продажи.
+</p>
+        </div>
+
+        <div class="theme-card">
+          <div class="theme-card__icon theme-card__icon--navy">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#002699" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="tag tag--gold" style="margin-bottom:12px;">Панель 4</div>
+          <h3 class="theme-card__title">Институт страхования: Фундамент экспертизы и будущее профессии</h3>
+          <p class="theme-card__body">Панель посвящена развитию Института страхования как центра профессиональной экспертизы, подготовки кадров и научных исследований, определяющего устойчивое и технологичное будущее страхового рынка Казахстана.
+</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ AGENDA ═══════════════════════════ -->
+  <section class="section section--dark" id="agenda">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div>
+          <p class="eyebrow" style="color:var(--gold)">Полная программа</p>
+          <h2 class="section-title section-title--light">17 сентября 2026</h2>
+          <div class="divider"></div>
+        </div>
+        <p style="font-size:13px;color:rgba(255,255,255,.4);">InterContinental Almaty · Желтоксан 181</p>
+      </div>
+      <div style="margin-top:36px;" class="fade-up">
+
+        <!-- Expandable Agenda Cards -->
+        <div class="agenda__timeline">
+
+          <!-- Opening -->
+          <div class="agenda-card">
+            <div class="agenda-card__header" onclick="this.parentElement.querySelector('.agenda-card__content').classList.toggle('open'); this.querySelector('.agenda-card__toggle').classList.toggle('open');">
+              <div class="agenda-card__time">08:30</div>
+              <div class="agenda-card__title">Регистрация участников &amp; Welcome Coffee</div>
+              <div class="agenda-card__toggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="agenda-card__content">
+              <p class="agenda-card__description">Регистрация и приветственный кофе-брейк.</p>
+            </div>
+          </div>
+
+          <!-- Opening Ceremony -->
+          <div class="agenda-card">
+            <div class="agenda-card__header" onclick="this.parentElement.querySelector('.agenda-card__content').classList.toggle('open'); this.querySelector('.agenda-card__toggle').classList.toggle('open');">
+              <div class="agenda-card__time">09:30</div>
+              <div class="agenda-card__title">Торжественное открытие форума</div>
+              <div class="agenda-card__toggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="agenda-card__content">
+              <p class="agenda-card__description">Официальное приветствие организаторов и почетных гостей.</p>
+              <div class="agenda-card__section-title">Модераторы</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Модератор 1</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 1 -->
+          <div class="agenda-card">
+            <div class="agenda-card__header" onclick="this.parentElement.querySelector('.agenda-card__content').classList.toggle('open'); this.querySelector('.agenda-card__toggle').classList.toggle('open');">
+              <div class="agenda-card__time">09:45</div>
+              <div class="agenda-card__title">Стратегия 2030: Векторы законодательного развития</div>
+              <div class="agenda-card__toggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="agenda-card__content">
+              <p class="agenda-card__description">Трансформация страхового сектора до 2030 года через новую редакцию закона. Инновационные бизнес-модели и вклад отрасли в ВВП.</p>
+              <div class="agenda-card__section-title">Модератор</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Модератор</div>
+                </div>
+              </div>
+              <div class="agenda-card__section-title">Спикеры</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 1</div>
+                </div>
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 2</div>
+                </div>
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 3</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Special Talk 1 -->
+          <div class="agenda-card">
+            <div class="agenda-card__header" onclick="this.parentElement.querySelector('.agenda-card__content').classList.toggle('open'); this.querySelector('.agenda-card__toggle').classList.toggle('open');">
+              <div class="agenda-card__time">10:45</div>
+              <div class="agenda-card__title">Специальный доклад №1</div>
+              <div class="agenda-card__toggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="agenda-card__content">
+              <p class="agenda-card__description">Экспертный разбор ключевого вызова индустрии.</p>
+              <div class="agenda-card__section-title">Спикер</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coffee Break -->
+          <div class="agenda-card">
+            <div class="agenda-card__header">
+              <div class="agenda-card__time">11:05</div>
+              <div class="agenda-card__title" style="color: var(--gold);">Coffee Break</div>
+              <div></div>
+            </div>
+          </div>
+
+          <!-- Special Talk 2 -->
+          <div class="agenda-card">
+            <div class="agenda-card__header" onclick="this.parentElement.querySelector('.agenda-card__content').classList.toggle('open'); this.querySelector('.agenda-card__toggle').classList.toggle('open');">
+              <div class="agenda-card__time">11:25</div>
+              <div class="agenda-card__title">Специальный доклад №2</div>
+              <div class="agenda-card__toggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="agenda-card__content">
+              <p class="agenda-card__description">Экспертный разбор ключевого вызова индустрии.</p>
+              <div class="agenda-card__section-title">Спикер</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2 -->
+          <div class="agenda-card">
+            <div class="agenda-card__header" onclick="this.parentElement.querySelector('.agenda-card__content').classList.toggle('open'); this.querySelector('.agenda-card__toggle').classList.toggle('open');">
+              <div class="agenda-card__time">11:45</div>
+              <div class="agenda-card__title">Страховой пояс Шелкового пути</div>
+              <div class="agenda-card__toggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="agenda-card__content">
+              <p class="agenda-card__description">Изучение трансграничных возможностей в тюркоязычных государствах. Страхование грузов, логистика в новых торговых коридорах.</p>
+              <div class="agenda-card__section-title">Модератор</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Модератор</div>
+                </div>
+              </div>
+              <div class="agenda-card__section-title">Спикеры</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 1</div>
+                </div>
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 2</div>
+                </div>
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 3</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lunch -->
+          <div class="agenda-card">
+            <div class="agenda-card__header">
+              <div class="agenda-card__time">12:50</div>
+              <div class="agenda-card__title" style="color: var(--gold);">Networking Lunch</div>
+              <div></div>
+            </div>
+          </div>
+
+          <!-- Panel 3 -->
+          <div class="agenda-card">
+            <div class="agenda-card__header" onclick="this.parentElement.querySelector('.agenda-card__content').classList.toggle('open'); this.querySelector('.agenda-card__toggle').classList.toggle('open');">
+              <div class="agenda-card__time">14:00</div>
+              <div class="agenda-card__title">Жизнь не по плану: Страхование будущего</div>
+              <div class="agenda-card__toggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="agenda-card__content">
+              <p class="agenda-card__description">Анализ причин выбора депозитов и пути преодоления психологических барьеров. Накопительное страхование и пенсионные аннуитеты.</p>
+              <div class="agenda-card__section-title">Модератор</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Модератор</div>
+                </div>
+              </div>
+              <div class="agenda-card__section-title">Спикеры</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 1</div>
+                </div>
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 2</div>
+                </div>
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 3</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Special Talk 3 -->
+          <div class="agenda-card">
+            <div class="agenda-card__header" onclick="this.parentElement.querySelector('.agenda-card__content').classList.toggle('open'); this.querySelector('.agenda-card__toggle').classList.toggle('open');">
+              <div class="agenda-card__time">15:00</div>
+              <div class="agenda-card__title">Специальный доклад №3</div>
+              <div class="agenda-card__toggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="agenda-card__content">
+              <p class="agenda-card__description">Экспертный разбор ключевого вызова индустрии.</p>
+              <div class="agenda-card__section-title">Спикер</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 4 -->
+          <div class="agenda-card">
+            <div class="agenda-card__header" onclick="this.parentElement.querySelector('.agenda-card__content').classList.toggle('open'); this.querySelector('.agenda-card__toggle').classList.toggle('open');">
+              <div class="agenda-card__time">15:20</div>
+              <div class="agenda-card__title">Институт страхования: Фундамент экспертизы</div>
+              <div class="agenda-card__toggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="agenda-card__content">
+              <p class="agenda-card__description">Развитие Института страхования как центра профессиональной экспертизы, подготовки кадров и научных исследований.</p>
+              <div class="agenda-card__section-title">Модератор</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Модератор</div>
+                </div>
+              </div>
+              <div class="agenda-card__section-title">Спикеры</div>
+              <div class="speaker-placeholders">
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 1</div>
+                </div>
+                <div class="speaker-placeholder">
+                  <div class="speaker-placeholder__text">Спикер 2</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Closing -->
+          <div class="agenda-card">
+            <div class="agenda-card__header">
+              <div class="agenda-card__time">16:20</div>
+              <div class="agenda-card__title" style="color: var(--gold);">Закрытие форума</div>
+              <div></div>
+            </div>
+          </div>
+
+          <!-- Evening Coffee -->
+          <div class="agenda-card">
+            <div class="agenda-card__header">
+              <div class="agenda-card__time">16:30</div>
+              <div class="agenda-card__title" style="color: var(--gold);">Вечерний Coffee Break</div>
+              <div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SPEAKERS ═══════════════════════════ -->
+  <section class="section" id="speakers">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div>
+          <p class="eyebrow">Голоса, которым доверяет страховая индустрия</p>
+          <h2 class="section-title">Спикеры форума</h2>
+          <div class="divider"></div>
+        </div>
+        <a href="https://ipgf.kz/registraciya-na-strahovoy-forum-2026/" class="btn btn--gold" style="white-space:nowrap;">Регистрация на форум</a>
+      </div>
+      <div class="speakers__grid fade-up">
+
+        <!-- Speaker 1 -->
+        <div class="speaker-card">
+          <div class="speaker-card__photo">
+            <img src="https://placehold.co/400x400/1E3A5F/E8EDF4?text=Speaker+1" alt="Speaker photo" />
+            <div class="speaker-card__track"><span class="tag tag--teal">Панель</span></div>
+          </div>
+          <div class="speaker-card__body">
+            <div class="speaker-card__name">Имя Фамилия</div>
+            <div class="speaker-card__title">Insurance Payment Guarantee Fund</div>
+            <div class="speaker-card__company">
+              <img src="https://placehold.co/28x28/E8EDF4/1E3A5F?text=I" class="speaker-card__company-logo" alt="IPGF" />
+              <span class="speaker-card__company-name">IPGF Kazakhstan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Speaker 2 -->
+        <div class="speaker-card">
+          <div class="speaker-card__photo">
+            <img src="https://placehold.co/400x400/0ABFBC/0A1628?text=Speaker+2" alt="Speaker photo" />
+            <div class="speaker-card__track"><span class="tag tag--gold">Доклад</span></div>
+          </div>
+          <div class="speaker-card__body">
+            <div class="speaker-card__name">Имя Фамилия</div>
+            <div class="speaker-card__title">Insurance Payment Guarantee Fund</div>
+            <div class="speaker-card__company">
+              <img src="https://placehold.co/28x28/E8EDF4/1E3A5F?text=I" class="speaker-card__company-logo" alt="IPGF" />
+              <span class="speaker-card__company-name">IPGF Kazakhstan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Speaker 3 -->
+        <div class="speaker-card">
+          <div class="speaker-card__photo">
+            <img src="https://placehold.co/400x400/C9A84C/0A1628?text=Speaker+3" alt="Speaker photo" />
+            <div class="speaker-card__track"><span class="tag tag--teal">Workshop</span></div>
+          </div>
+          <div class="speaker-card__body">
+            <div class="speaker-card__name">Имя Фамилия</div>
+            <div class="speaker-card__title">Insurance Payment Guarantee Fund</div>
+            <div class="speaker-card__company">
+              <img src="https://placehold.co/28x28/E8EDF4/1E3A5F?text=I" class="speaker-card__company-logo" alt="IPGF" />
+              <span class="speaker-card__company-name">IPGF Kazakhstan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Speaker 4 -->
+        <div class="speaker-card">
+          <div class="speaker-card__photo">
+            <img src="https://placehold.co/400x400/1E3A5F/C9A84C?text=Speaker+4" alt="Speaker photo" />
+            <div class="speaker-card__track"><span class="tag tag--teal">Keynote</span></div>
+          </div>
+          <div class="speaker-card__body">
+            <div class="speaker-card__name">Имя Фамилия</div>
+            <div class="speaker-card__title">Insurance Payment Guarantee Fund</div>
+            <div class="speaker-card__company">
+              <img src="https://placehold.co/28x28/E8EDF4/1E3A5F?text=I" class="speaker-card__company-logo" alt="IPGF" />
+              <span class="speaker-card__company-name">IPGF Kazakhstan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Speaker 5 -->
+        <div class="speaker-card">
+          <div class="speaker-card__photo">
+            <img src="https://placehold.co/400x400/0A1628/0ABFBC?text=Speaker+5" alt="Speaker photo" />
+            <div class="speaker-card__track"><span class="tag tag--gold">Panel</span></div>
+          </div>
+          <div class="speaker-card__body">
+            <div class="speaker-card__name">Имя Фамилия</div>
+            <div class="speaker-card__title">Insurance Payment Guarantee Fund</div>
+            <div class="speaker-card__company">
+              <img src="https://placehold.co/28x28/E8EDF4/1E3A5F?text=I" class="speaker-card__company-logo" alt="IPGF" />
+              <span class="speaker-card__company-name">IPGF Kazakhstan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Speaker 6 -->
+        <div class="speaker-card">
+          <div class="speaker-card__photo">
+            <img src="https://placehold.co/400x400/1E3A5F/E8EDF4?text=Speaker+6" alt="Speaker photo" />
+            <div class="speaker-card__track"><span class="tag tag--teal">Fireside</span></div>
+          </div>
+          <div class="speaker-card__body">
+            <div class="speaker-card__name">Имя Фамилия</div>
+            <div class="speaker-card__title">Insurance Payment Guarantee Fund</div>
+            <div class="speaker-card__company">
+              <img src="https://placehold.co/28x28/E8EDF4/1E3A5F?text=I" class="speaker-card__company-logo" alt="IPGF" />
+              <span class="speaker-card__company-name">IPGF Kazakhstan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Speaker 7 -->
+        <div class="speaker-card">
+          <div class="speaker-card__photo">
+            <img src="https://placehold.co/400x400/0ABFBC/0A1628?text=Speaker+7" alt="Speaker photo" />
+            <div class="speaker-card__track"><span class="tag tag--gold">Panel</span></div>
+          </div>
+          <div class="speaker-card__body">
+            <div class="speaker-card__name">Имя Фамилия</div>
+            <div class="speaker-card__title">Insurance Payment Guarantee Fund</div>
+            <div class="speaker-card__company">
+              <img src="https://placehold.co/28x28/E8EDF4/1E3A5F?text=I" class="speaker-card__company-logo" alt="IPGF" />
+              <span class="speaker-card__company-name">IPGF Kazakhstan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Speaker 8 -->
+        <div class="speaker-card">
+          <div class="speaker-card__photo">
+            <img src="https://placehold.co/400x400/C9A84C/1E3A5F?text=Speaker+8" alt="Speaker photo" />
+            <div class="speaker-card__track"><span class="tag tag--teal">Workshop</span></div>
+          </div>
+          <div class="speaker-card__body">
+            <div class="speaker-card__name">Имя Фамилия</div>
+            <div class="speaker-card__title">Insurance Payment Guarantee Fund</div>
+            <div class="speaker-card__company">
+              <img src="https://placehold.co/28x28/E8EDF4/1E3A5F?text=I" class="speaker-card__company-logo" alt="IPGF" />
+              <span class="speaker-card__company-name">IPGF Kazakhstan</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SPONSORS ═══════════════════════════ -->
+  <section style="padding:48px 0; border-top:1px solid rgba(10,22,40,.07); border-bottom:1px solid rgba(10,22,40,.07);">
+    <div class="container">
+      <p style="text-align:center;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:32px;">Партнеры форума</p>
+      <div class="sponsors__row">
+        <img src="https://placehold.co/120x36/E8EDF4/7A8FA6?text=Halyk+Bank" class="sponsors__logo" alt="Halyk Bank" />
+        <img src="https://placehold.co/120x36/E8EDF4/7A8FA6?text=Deloitte+CIS" class="sponsors__logo" alt="Deloitte CIS" />
+        <img src="https://placehold.co/120x36/E8EDF4/7A8FA6?text=Swiss+Re" class="sponsors__logo" alt="Swiss Re" />
+        <img src="https://placehold.co/120x36/E8EDF4/7A8FA6?text=PwC" class="sponsors__logo" alt="PwC" />
+        <img src="https://placehold.co/120x36/E8EDF4/7A8FA6?text=KPMG" class="sponsors__logo" alt="KPMG" />
+        <img src="https://placehold.co/120x36/E8EDF4/7A8FA6?text=Munich+Re" class="sponsors__logo" alt="Munich Re" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ VENUE ═══════════════════════════ -->
+  <section class="section section--slate" id="venue">
+    <div class="container">
+      <div class="fade-up" style="margin-bottom:52px;">
+        <p class="eyebrow">Место проведения форума</p>
+        <h2 class="section-title">InterContinental Almaty</h2>
+        <div class="venue__detail-body">ул. Желтоксан, 181</div>
+        <div class="divider"></div>
+      </div>
+      <div class="venue__grid fade-up">
+        <div class="venue__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2906.747589969042!2d76.9376474767173!3d43.235751479329316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38836ebff61e6c7b%3A0x28edfb2a9f5cbc4c!2sInterContinental%20Almaty%20by%20IHG!5e0!3m2!1sen!2sus!4v1782670439227!5m2!1sen!2sus"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="KIF 2026 Venue Map">
+          </iframe>
+        </div>
+        <div class="venue__details">
+          <div class="venue__detail-block">
+            <div class="venue__detail-title">InterContinental Almaty</div>
+            <div class="venue__detail-body">ул. Желтоксан, 181</div>
+          </div>
+          <div class="venue__detail-block">
+            <div class="venue__detail-label">Место положения организатора</div>
+            <div class="venue__detail-title">Фонд Гарантирования Страховых Выплат</div>
+            <div class="venue__detail-body">ул. Рыскулбекова 28/7, ЖК «Бай-Тал»</div>
+          <!--
+          <div class="venue__detail-block">
+            <div class="venue__detail-label">Recommended Accommodation</div>
+            <div class="venue__detail-title">Partner Hotels</div>
+            <div class="venue__hotels">
+              <div class="venue__hotel">
+                <div>
+                  <div class="venue__hotel-name">The Ritz-Carlton Almaty</div>
+                  <div class="venue__hotel-dist">Conference rate available · On-site</div>
+                </div>
+                <a href="#" class="btn btn--gold" style="padding:8px 14px;font-size:12px;">Book</a>
+              </div>
+              <div class="venue__hotel">
+                <div>
+                  <div class="venue__hotel-name">Intercontinental Almaty</div>
+                  <div class="venue__hotel-dist">950m · 12 min walk</div>
+                </div>
+                <a href="#" class="btn btn--gold" style="padding:8px 14px;font-size:12px;">Book</a>
+              </div>
+              <div class="venue__hotel">
+                <div>
+                  <div class="venue__hotel-name">Marriott Almaty</div>
+                  <div class="venue__hotel-dist">1.2km · Shuttle available</div>
+                </div>
+                <a href="#" class="btn btn--gold" style="padding:8px 14px;font-size:12px;">Book</a>
+              </div>
+            </div>
+          </div>
+          <div class="venue__detail-block">
+            <div class="venue__detail-label">Getting There</div>
+            <div class="venue__detail-title">Almaty International Airport (ALA)</div>
+            <div class="venue__detail-body">25 km from venue. Taxi approx. 35 min, ₸4,500–6,000. Shuttle service for conference delegates available — details in your registration confirmation email. Direct flights from Istanbul, Dubai, Moscow, Frankfurt, and Beijing.</div>
+          </div>
+          -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ REGISTER CTA ═══════════════════════════ -->
+  <section class="cta-band" id="register">
+    <div class="container">
+      <div class="cta-band__inner fade-up">
+        <p style="font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:14px;">Регистрация открыта</p>
+        <h2 class="cta-band__title">Не пропустите KIF <em>2026</em></h2>
+        <p class="cta-band__sub">Участие в форуме бесплатно для зарегистрированных участников. Аккредитация СМИ обязательна.</p>
+        <div class="cta-band__actions">
+          <a href="https://ipgf.kz/registraciya-na-strahovoy-forum-2026/" class="btn btn--gold" style="font-size:15px;padding:16px 36px;" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Регистрация участников
+          </a>
+          <a href="#" class="btn btn--outline" style="font-size:15px;padding:16px 36px;">Аккредитация СМИ</a>
+        </div>
+        <p style="font-size:12px;color:rgba(255,255,255,.3);margin-top:20px;">По всем вопросам обращаться <a href="mailto:ipgf@ipgf.kz" style="color:var(--teal);">ipgf@ipgf.kz</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="nav__logo">
+            <div class="nav__logo-mark"><span>KIF 2026</span></div>
+          </div>
+          <div class="footer__brand-name">Kazakhstan Insurance Forum 2026</div>
+          <p class="footer__brand-desc">Форум, организованный IPGF, объединит специалистов, управленцев, аналитиков и представителей смежных отраслей для обсуждения актуальных направлений роста страхового сектора</p>
+        </div>
+        <div>
+          <div class="footer__col-title">Навигация</div>
+          <ul class="footer__links">
+            <li><a href="#about">О форуме 2026</a></li>
+            <li><a href="#themes">Основные форума</a></li>
+            <li><a href="#agenda">Полная программа</a></li>
+            <li><a href="#speakers">Спикеры форума</a></li>
+            <li><a href="#venue">Место проведения</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Организатор</div>
+          <ul class="footer__links">
+            <li><a href="https://ipgf.kz/">Сайт ФГСВ</a></li>
+            <li><a href="https://ipgf.kz/about/">О Фонде Гарантирования Страховых Выплат</a></li>
+            <li><a href="mailto:ipgf@ipgf.kz">Контакт ФГСВ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Insurance Payment Guarantee Fund (IPGF). All rights reserved. Almaty, Kazakhstan.</p>
+        <div class="footer__social">
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/company/jsc-insurance-payment-guarantee-fund" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <!-- Инстаграм -->
+          <a href="https://www.instagram.com/ipgf.kz/" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+  </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── NAV SCROLL ──
+    const nav = document.getElementById('main-nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // gallery autoplay
+    document.addEventListener('DOMContentLoaded', () => {
+      const gallery = document.getElementById('galleryTrack');
+      const slides = gallery.querySelectorAll('img');
+      const totalSlides = slides.length;
+      let currentIndex = 0;
+      
+      // autoplay interval based on 4-second setting
+      setInterval(() => {
+        currentIndex++;
+        
+        if (currentIndex >= totalSlides) {
+          currentIndex = 0;
+        }
+
+        const shiftPercentage = -(currentIndex * 100);
+        gallery.style.transform = `translateX(${shiftPercentage}%)`;
+      }, 4000);
+
+    });
+
+
+    // ── COUNTDOWN ──
+    const eventDate = new Date('2026-09-17T08:30:00+05:00');
+    function updateCountdown() {
+      const now = new Date();
+      const diff = eventDate - now;
+      if (diff <= 0) {
+        document.getElementById('cd-days').textContent = '00';
+        document.getElementById('cd-hours').textContent = '00';
+        document.getElementById('cd-mins').textContent = '00';
+        document.getElementById('cd-secs').textContent = '00';
+        return;
+      }
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      document.getElementById('cd-days').textContent  = String(d).padStart(2,'0');
+      document.getElementById('cd-hours').textContent = String(h).padStart(2,'0');
+      document.getElementById('cd-mins').textContent  = String(m).padStart(2,'0');
+      document.getElementById('cd-secs').textContent  = String(s).padStart(2,'0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // ── AGENDA TABS ──
+    function switchDay(id, btn) {
+      document.querySelectorAll('.agenda__day').forEach(d => d.classList.remove('active'));
+      document.querySelectorAll('.agenda__tab').forEach(t => t.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    // ── SIGNAL GRID CANVAS ──
+    (function() {
+      const canvas = document.getElementById('signal-canvas');
+      const ctx = canvas.getContext('2d');
+      let W, H, nodes, animFrame;
+      const NODE_COUNT = 60;
+
+      function resize() {
+        W = canvas.width = canvas.offsetWidth;
+        H = canvas.height = canvas.offsetHeight;
+        initNodes();
+      }
+
+      function initNodes() {
+        nodes = Array.from({ length: NODE_COUNT }, () => ({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          vx: (Math.random() - .5) * .4,
+          vy: (Math.random() - .5) * .4,
+          r: Math.random() * 1.5 + .5
+        }));
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, W, H);
+        // Update positions
+        nodes.forEach(n => {
+          n.x += n.vx; n.y += n.vy;
+          if (n.x < 0 || n.x > W) n.vx *= -1;
+          if (n.y < 0 || n.y > H) n.vy *= -1;
+        });
+        // Draw edges
+        for (let i = 0; i < nodes.length; i++) {
+          for (let j = i + 1; j < nodes.length; j++) {
+            const dx = nodes[i].x - nodes[j].x;
+            const dy = nodes[i].y - nodes[j].y;
+            const dist = Math.sqrt(dx*dx + dy*dy);
+            if (dist < 150) {
+              ctx.beginPath();
+              ctx.moveTo(nodes[i].x, nodes[i].y);
+              ctx.lineTo(nodes[j].x, nodes[j].y);
+              ctx.strokeStyle = `rgba(77,217,255,${(1 - dist/150) * .22})`;
+              ctx.lineWidth = .7;
+              ctx.stroke();
+            }
+          }
+        }
+        // Draw nodes
+        nodes.forEach(n => {
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(77,217,255,.55)';
+          ctx.fill();
+        });
+        animFrame = requestAnimationFrame(draw);
+      }
+
+      const ro = new ResizeObserver(resize);
+      ro.observe(canvas.parentElement);
+      resize();
+      draw();
+
+      // Respect reduced motion
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        cancelAnimationFrame(animFrame);
+        ctx.clearRect(0, 0, W, H);
+      }
+    })();
+
+    // ── SCROLL FADE-IN ──
+    const fadeEls = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: .12 });
+    fadeEls.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
