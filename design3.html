@@ -152,6 +152,27 @@
     .support-banner__img { width: 80px; height: 80px; object-fit: contain; margin: 0 auto 12px; }
     @media (max-width: 768px) { .about__grid { grid-template-columns: 1fr; gap: 40px; } .about__badge { right: 0; } }
 
+    /* ── HISTORY ── */
+    .history { background: linear-gradient(135deg, #001A40 0%, #002150 50%, #001A40 100%); position: relative; overflow: hidden; }
+    .history::before { content: ''; position: absolute; top: -50%; right: -20%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(77,217,255,.08) 0%, transparent 70%); border-radius: 50%; }
+    .history__inner { position: relative; z-index: 2; }
+    .history__header { text-align: center; margin-bottom: 60px; }
+    .history__title { font-family: var(--ff-display); font-size: clamp(36px, 5vw, 56px); font-weight: 700; line-height: 1.2; margin-bottom: 24px; }
+    .history__title-teal { color: var(--teal); }
+    .history__title-white { color: var(--white); }
+    .history__description { font-size: 16px; line-height: 1.7; color: rgba(255,255,255,.7); max-width: 800px; margin: 0 auto; }
+    .history__gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 60px 0 80px; }
+    .history-card { position: relative; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4/3; cursor: pointer; transition: transform .3s ease, box-shadow .3s ease; border: 2px solid rgba(77,217,255,.2); }
+    .history-card:hover { transform: translateY(-8px); box-shadow: 0 16px 48px rgba(77,217,255,.2); border-color: rgba(77,217,255,.4); }
+    .history-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+    .history-card:hover img { transform: scale(1.05); }
+    .history__stats { display: grid; grid-template-columns: repeat(4, 1fr); justify-content: center; gap: 32px; text-align: center; padding: 40px 0; border-top: 1px solid rgba(77,217,255,.2); border-bottom: 1px solid rgba(77,217,255,.2); }
+    .history__stat { }
+    .history__stat-number { font-family: var(--ff-display); font-size: clamp(36px, 4vw, 56px); font-weight: 700; color: var(--teal); line-height: 1; margin-bottom: 12px; }
+    .history__stat-label { font-size: 14px; color: rgba(255,255,255,.6); line-height: 1.5; text-transform: capitalize; }
+    @media (max-width: 1024px) { .history__gallery { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 768px) { .history__gallery { grid-template-columns: 1fr; } .history__stats { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+
     /* ── THEMES ── */
     .themes__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 52px; }
     .theme-card { background: var(--white); border: 1px solid rgba(0,38,153,.08); border-radius: var(--radius-lg); padding: 32px; transition: box-shadow .2s, transform .2s; }
@@ -199,7 +220,7 @@
     .agenda-card__content { max-height: 0; overflow: hidden; transition: max-height .4s ease, opacity .4s ease; opacity: 0; }
     .agenda-card__content.open { opacity: 1; }
     .agenda-card__body { padding: 0 24px 24px 24px; }
-    .agenda-card__description { font-size: 16px; color: rgba(255,255,255,.7); line-height: 1.6; margin-bottom: 24px; }
+    .agenda-card__description { font-size: 16px; color: rgba(255,255,255,.7); line-height: 1.6; margin-bottom: 24px; list-style-type: disc; }
     .agenda-card__section { margin-bottom: 20px; }
     .agenda-card__section:last-child { margin-bottom: 0; }
     .agenda-card__section-title { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
@@ -211,7 +232,19 @@
     .speaker-item__title { font-size: 10px; color: rgba(255,255,255,.5); line-height: 1.3; margin-top: 4px; }
     .agenda-card.track-navy .speaker-item__avatar { border-color: rgba(0,51,187,.3); background: linear-gradient(135deg, rgba(0,51,187,.15) 0%, rgba(0,51,187,.1) 100%); }
     .agenda-card.track-gold .speaker-item__avatar { border-color: rgba(212,166,69,.3); background: linear-gradient(135deg, rgba(212,166,69,.15) 0%, rgba(212,166,69,.1) 100%); }
-    @media (max-width: 900px) { .agenda__header { flex-direction: column; } .agenda-item { grid-template-columns: 80px 1fr; gap: 24px; } }
+    .agenda-theme-section { margin-bottom: 80px; position: relative; padding-top: 40px; }
+    .agenda-theme-section:first-of-type { padding-top: 0; }
+    .agenda-theme-header { display: flex; align-items: flex-start; gap: 32px; margin-bottom: 48px; padding-bottom: 32px; border-bottom: 1px solid rgba(77,217,255,.15); }
+    .agenda-theme-icon { width: 64px; height: 64px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .agenda-theme-icon--navy { background: rgba(0,51,187,.15); }
+    .agenda-theme-icon--teal { background: rgba(77,217,255,.15); }
+    .agenda-theme-icon--gold { background: rgba(212,166,69,.15); }
+    .agenda-theme-icon svg { width: 32px; height: 32px; }
+    .agenda-theme-content { flex: 1; }
+    .agenda-theme-tag { display: inline-block; margin-bottom: 12px; }
+    .agenda-theme-title { font-family: var(--ff-display); font-size: clamp(20px, 3vw, 32px); font-weight: 700; color: var(--white); line-height: 1.3; margin-bottom: 12px; }
+    .agenda-theme-desc { font-size: 14px; color: rgba(255,255,255,.6); line-height: 1.6; }
+    @media (max-width: 900px) { .agenda__header { flex-direction: column; } .agenda-item { grid-template-columns: 80px 1fr; gap: 24px; } .agenda-theme-header { flex-direction: column; gap: 20px; } }
     @media (max-width: 600px) { .agenda__timeline::before { left: 35px; } .agenda-item { grid-template-columns: 60px 1fr; gap: 16px; } .agenda-item__time { font-size: 11px; } .agenda-item__time::after { right: -40px; } }
 
     /* ── SPEAKERS ── */
@@ -237,7 +270,7 @@
 
     /* ── VENUE ── */
     .venue__grid { display: grid; grid-template-columns: 1fr 400px; gap: 60px; align-items: start; }
-    .venue__map { border-radius: var(--radius-lg); overflow: hidden; height: 200px; background: var(--slate); border: 1px solid rgba(0,38,153,.1); }
+    .venue__map { border-radius: var(--radius-lg); overflow: hidden; height: 400px; background: var(--slate); border: 1px solid rgba(0,38,153,.1); }
     .venue__map iframe { width: 100%; height: 100%; border: 0; }
     .venue__details { display: flex; flex-direction: column; gap: 24px; }
     .venue__detail-block { padding-bottom: 24px; border-bottom: 1px solid rgba(10,22,40,.07); }
@@ -407,68 +440,61 @@
     </div>
   </section>
 
-  <!-- ═══════════════════════════ THEMES ═══════════════════════════ 
-  <section class="section section--slate" id="themes">
+  <!-- ═══════════════════════════ HISTORY ═══════════════════════════ -->
+  <section class="section history" id="history">
     <div class="container">
-      <div class="section-header fade-up">
-        <div>
-          <p class="eyebrow">Панельные сессии</p>
-          <h2 class="section-title">Основные темы форума</h2>
-          <div class="divider"></div>
-        </div>
-        <p style="max-width:380px;font-size:14px;color:var(--muted);line-height:1.7;">Четыре высокоэффективные дискуссии, каждая из которых посвящена определяющей задаче для страхового сектора Казахстана.</p>
+      <div class="history__header fade-up">
+        <h2 class="history__title">
+          <span class="history__title-teal">ИСТОРИЯ</span>
+          <span class="history__title-white">ФОРУМА</span>
+        </h2>
+        <p class="history__description">
+          Kazakhstan Insurance Forum — это ежегодная международная площадка для обсуждения ключевых вопросов развития страхового рынка. С момента своего создания в 2023 году, форум стал центром встречи лидеров индустрии, регуляторов и экспертов, определяющих будущее страхования в Казахстане и Центральной Азии.
+        </p>
       </div>
-      <div class="themes__grid fade-up" style="grid-template-columns: repeat(2,1fr);">
 
-        <div class="theme-card">
-          <div class="theme-card__icon theme-card__icon--navy">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#002699" stroke-width="1.8"><path d="M3 19L9 13L13 17L21 8M21 8H16M21 8V13" rx="2"/></svg>
-          </div>
-          <div class="tag tag--teal" style="margin-bottom:12px;">Панель 1</div>
-          <h3 class="theme-card__title">Стратегия 2030: Векторы законодательного развития и трансформации</h3>
-          <p class="theme-card__body">Трансформация страхового сектора до 2030 года через призму новой редакции закона, которая призвана стать точкой роста и механизмом увеличения вклада отрасли в ВВП с текущих 1,5%. Эксперты обсудят инновационные бизнес-модели для повышения капитализации компаний, а также вопросы экономической целесообразности и баланса при расширении обязательных видов страхования.</p>
+      <div class="history__gallery fade-up">
+        <div class="history-card">
+          <img src="https://placehold.co/600x450/0A1628/4DD9FF?text=KIF+2023" alt="KIF 2023 photos">
         </div>
-
-        <div class="theme-card">
-          <div class="theme-card__icon theme-card__icon--teal">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#2593AB" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
-          </div>
-          <div class="tag tag--teal" style="margin-bottom:12px;">Панель 2</div>
-          <h3 class="theme-card__title">Страховой пояс Шелкового пути: Интеграция тюркских рынков</h3>
-          <p class="theme-card__body">Изучение трансграничных возможностей в тюркоязычных государствах - страхование грузов и логистики в новых торговых коридорах, объединение рисков катастроф NatCat, защита инвестиций в инфраструктуру и гармонизация законодательства.</p>
+        <div class="history-card">
+          <img src="https://placehold.co/600x450/0A1628/4DD9FF?text=KIF+2024" alt="KIF 2024 photos">
         </div>
-
-        <div class="theme-card">
-          <div class="theme-card__icon theme-card__icon--gold">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#D4A645" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
-          </div>
-          <div class="tag tag--gold" style="margin-bottom:12px;">Панель 3</div>
-          <h3 class="theme-card__title">Жизнь не по плану: Почему мы боимся страховать будущее?</h3>
-          <p class="theme-card__body">Эксперты обсудят, как изменить отношение к страхованию будущего, преодолеть поведенческие барьеры клиентов, раскрыть потенциал накопительных страховых продуктов и пенсионных аннуитетов, а также укрепить доверие к рынку через высокие стандарты сервиса и этичные продажи.
-</p>
+        <div class="history-card">
+          <img src="https://placehold.co/600x450/0A1628/4DD9FF?text=KIF+2025" alt="KIF 2025 photos">
         </div>
+      </div>
 
-        <div class="theme-card">
-          <div class="theme-card__icon theme-card__icon--navy">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#002699" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          </div>
-          <div class="tag tag--gold" style="margin-bottom:12px;">Панель 4</div>
-          <h3 class="theme-card__title">Институт страхования: Фундамент экспертизы и будущее профессии</h3>
-          <p class="theme-card__body">Панель посвящена развитию Института страхования как центра профессиональной экспертизы, подготовки кадров и научных исследований, определяющего устойчивое и технологичное будущее страхового рынка Казахстана.
-</p>
+      <div class="history__stats fade-up">
+        <div class="history__stat">
+          <div class="history__stat-number">60+</div>
+          <div class="history__stat-label">спикеров<br/>и экспертов</div>
         </div>
-
+        <div class="history__stat">
+          <div class="history__stat-number">30+</div>
+          <div class="history__stat-label">стран<br/>участников</div>
+        </div>
+        <div class="history__stat">
+          <div class="history__stat-number">700+</div>
+          <div class="history__stat-label">участников<br/>всего</div>
+        </div>
+        <div class="history__stat">
+          <div class="history__stat-number">15+</div>
+          <div class="history__stat-label">инвесторов<br/>и партнеров</div>
+        </div>
       </div>
     </div>
   </section>
--->
-  <!-- ═══════════════════════════ AGENDA (NEW TIMELINE) ═══════════════════════════ -->
+
+  <!-- ═══════════════════════════ AGENDA WITH THEMES (UNIFIED) ═══════════════════════════ -->
   <section class="section section--dark" id="agenda">
     <div class="container">
       <div class="agenda__header fade-up">
         <div class="agenda__title-block">
           <p class="agenda__eyebrow">Полная программа</p>
-          <h2 class="agenda__main-title">Программа</h2>
+          <h2 class="agenda__main-title">
+            <a href="KAZAKHSTAN INSURANCE FORUM 2026_ НОВЫЕ ГОРИЗОНТЫ.docx" download="KIF2026_Agenda.pdf" class="agenda__download-link">Программа форума</a>
+          </h2>
           <div class="divider"></div>
           <p class="agenda__subtitle">17 сентября 2026 · InterContinental Almaty · Желтоксан 181</p>
         </div>
@@ -503,7 +529,7 @@
           <div class="agenda-card track-navy">
             <div class="agenda-card__header">
               <div class="agenda-card__left">
-                <div class="agenda-card__track" style="color: #0033BB;">
+                <div class="agenda-card__track" style="color: var(--gold);">
                   <span class="agenda-card__track-dot"></span>
                   <span class="agenda-card__track-name">Открытие</span>
                 </div>
@@ -532,13 +558,26 @@
           </div>
         </div>
 
+        <!-- ════════ THEME 1: STRATEGY 2030 ════════ -->
+        <div class="agenda-theme-section">
+          <div class="agenda-theme-header fade-up">
+            <div class="agenda-theme-icon agenda-theme-icon--navy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#0033BB" stroke-width="2"><path d="M3 19L9 13L13 17L21 8M21 8H16M21 8V13"/></svg>
+            </div>
+            <div class="agenda-theme-content">
+              <div class="agenda-theme-tag"><span class="tag tag--teal">Панель 1</span></div>
+              <h3 class="agenda-theme-title">Стратегия 2030: Векторы законодательного развития и трансформации</h3>
+              <p class="agenda-theme-desc">Трансформация страхового сектора до 2030 года через призму новой редакции закона. Эксперты обсудят инновационные бизнес-модели для повышения капитализации компаний и роста вклада отрасли в ВВП.</p>
+            </div>
+          </div>
+
         <!-- Panel 1: Strategy 2030 -->
         <div class="agenda-item">
           <div class="agenda-item__time">09:45</div>
           <div class="agenda-card track-navy">
             <div class="agenda-card__header">
               <div class="agenda-card__left">
-                <div class="agenda-card__track" style="color: #0033BB;">
+                <div class="agenda-card__track" style="color: var(--gold);">
                   <span class="agenda-card__track-dot"></span>
                   <span class="agenda-card__track-name">Панель 1</span>
                 </div>
@@ -550,7 +589,12 @@
             </div>
             <div class="agenda-card__content">
               <div class="agenda-card__body">
-                <p class="agenda-card__description">Трансформация страхового сектора до 2030 года через новую редакцию закона. Инновационные бизнес-модели и вклад отрасли в ВВП.</p>
+                <ul class="agenda-card__description">
+                  <li>Закон как точка роста: Анализ новой редакции закона и его влияния на динамику рынка.</li>
+                  <li>Масштабирование рынка: Как увеличить вклад страхования в ВВП (с текущих 1,5%) и сделать отрасль стратегическим источником инвестиций.</li>
+                  <li>Бизнес-модели будущего: Стратегии обеспечения роста капитализации компаний к 2030 году.</li>
+                  <li>Граница ответственности: Экономическая целесообразность и баланс в расширении обязательных видов страхования.</li>
+                </ul>
                 <div class="agenda-card__section">
                   <div class="agenda-card__section-title">Модератор</div>
                   <div class="speaker-grid">
@@ -676,6 +720,19 @@
           </div>
         </div>
 
+        <!-- ════════ THEME 2: SILK ROAD INSURANCE BELT ════════ -->
+        <div class="agenda-theme-section">
+          <div class="agenda-theme-header fade-up">
+            <div class="agenda-theme-icon agenda-theme-icon--teal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#4DD9FF" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div class="agenda-theme-content">
+              <div class="agenda-theme-tag"><span class="tag tag--teal">Панель 2</span></div>
+              <h3 class="agenda-theme-title">Страховой пояс Шелкового пути: Интеграция тюркских рынков</h3>
+              <p class="agenda-theme-desc">Изучение трансграничных возможностей в тюркоязычных государствах. Страхование грузов, логистика в новых торговых коридорах и гармонизация законодательства.</p>
+            </div>
+          </div>
+
         <!-- Panel 2: Silk Road Insurance Belt -->
         <div class="agenda-item">
           <div class="agenda-item__time">11:45</div>
@@ -694,7 +751,12 @@
             </div>
             <div class="agenda-card__content">
               <div class="agenda-card__body">
-                <p class="agenda-card__description">Изучение трансграничных возможностей в тюркоязычных государствах. Страхование грузов, логистика в новых торговых коридорах.</p>
+                <ul class="agenda-card__description">
+                  <li>Логистическая связность и Карго-страхование.</li>
+                  <li>Катастрофические риски (NatCat).</li>
+                  <li>Инфраструктурные инвестиции.</li>
+                  <li>Гармонизация законодательства.</li>
+                </ul>
                 <div class="agenda-card__section">
                   <div class="agenda-card__section-title">Модератор</div>
                   <div class="speaker-grid">
@@ -750,13 +812,26 @@
           </div>
         </div>
 
+        <!-- ════════ THEME 3: LIFE UNPLANNED ════════ -->
+        <div class="agenda-theme-section">
+          <div class="agenda-theme-header fade-up">
+            <div class="agenda-theme-icon agenda-theme-icon--gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#D4A645" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <div class="agenda-theme-content">
+              <div class="agenda-theme-tag"><span class="tag tag--gold">Панель 3</span></div>
+              <h3 class="agenda-theme-title">Жизнь не по плану: Почему мы боимся страховать будущее?</h3>
+              <p class="agenda-theme-desc">Как изменить отношение к страхованию будущего и преодолеть поведенческие барьеры клиентов. Накопительные страховые продукты и пенсионные аннуитеты.</p>
+            </div>
+          </div>
+
         <!-- Panel 3: Life Unplanned -->
         <div class="agenda-item">
           <div class="agenda-item__time">14:00</div>
           <div class="agenda-card track-navy">
             <div class="agenda-card__header">
               <div class="agenda-card__left">
-                <div class="agenda-card__track" style="color: #0033BB;">
+                <div class="agenda-card__track" style="color: var(--gold);">
                   <span class="agenda-card__track-dot"></span>
                   <span class="agenda-card__track-name">Панель 3</span>
                 </div>
@@ -842,6 +917,19 @@
             </div>
           </div>
         </div>
+
+        <!-- ════════ THEME 4: INSTITUTE OF INSURANCE ════════ -->
+        <div class="agenda-theme-section">
+          <div class="agenda-theme-header fade-up">
+            <div class="agenda-theme-icon agenda-theme-icon--navy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#0033BB" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="agenda-theme-content">
+              <div class="agenda-theme-tag"><span class="tag tag--gold">Панель 4</span></div>
+              <h3 class="agenda-theme-title">Институт страхования: Фундамент экспертизы и будущее профессии</h3>
+              <p class="agenda-theme-desc">Развитие Института страхования как центра профессиональной экспертизы, подготовки кадров и научных исследований страхового рынка.</p>
+            </div>
+          </div>
 
         <!-- Panel 4: Institute of Insurance -->
         <div class="agenda-item">
